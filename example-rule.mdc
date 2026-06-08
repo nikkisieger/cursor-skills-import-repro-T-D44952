@@ -1,0 +1,10 @@
+---
+description: Marker rule used to confirm that .mdc files import successfully via the GitHub/GitLab import flow.
+alwaysApply: false
+---
+
+# Example imported rule
+
+This is a placeholder project rule used in the T-D44952 repro. If you can see this rule listed in Cursor Settings > Rules, Skills, Subagents > Rules after running the Remote Rule (GitHub/GitLab) import against this repository, then the `.mdc` half of the import works as expected.
+
+The companion skills under `.cursor/skills/hello-skill/` and `.cursor/skills/another-skill/` are the half that should also appear under Skills but does not, which is the symptom being reproduced.
